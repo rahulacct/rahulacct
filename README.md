@@ -23,7 +23,7 @@ I'm currently pursuing a Master of Decision Analytics at Virginia Commonwealth U
 
 ### Pinned project
 
-**[Distribution Operations, Inventory and Margin Reporting](https://github.com/rahulreddyseelam/distribution-bi-project)**
+**[Distribution Operations, Inventory and Margin Reporting](https://github.com/rahulacct/distribution-bi-project)**
 An automated daily reporting pipeline for a multi-site distribution network. Four BigQuery SQL views feed a Python script that validates and reconciles the data (revenue checked to the cent), writes Excel files to OneDrive, and refreshes a Power BI dashboard. A Power Automate flow emails a success or failure alert every morning at 7:30 AM. Built on Google's public thelook_ecommerce sample data.
 
 `BigQuery` `Python` `Excel` `Power BI` `Power Automate`
