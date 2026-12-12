@@ -12,9 +12,7 @@
 
 ---
 
-I'm a Master of Decision Analytics student at VCU, with an MBA and a BBA behind me. I use data to help businesses make better decisions: pulling it, cleaning it, analyzing it, and turning it into something a manager can act on.
-
-This page is new on purpose. I'm only putting up work I'd be proud to walk someone through, so it will grow one solid project at a time.
+I'm currently pursuing a Master of Decision Analytics at Virginia Commonwealth University (VCU), where I have a 3.9 GPA and expect to graduate in May 2027. I also hold an MBA and a BBA in Finance.
 
 ### Experience
 
